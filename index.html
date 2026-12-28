@@ -327,6 +327,53 @@
       color: var(--accent);
     }
 
+    /* ── Engagements ── */
+    .engagement-year {
+      font-family: var(--serif);
+      font-size: 1.2rem;
+      font-weight: 400;
+      color: var(--text-bright);
+      margin-bottom: 1.8rem;
+    }
+
+    .engagement-list + .engagement-year {
+      margin-top: 2.5rem;
+    }
+
+    .engagement-list {
+      list-style: disc;
+      padding-left: 1.2rem;
+      margin: 0;
+    }
+
+    .engagement-list li {
+      font-family: var(--serif);
+      font-size: 1.02rem;
+      font-weight: 400;
+      line-height: 1.5;
+      color: var(--text);
+      margin-bottom: 0.45rem;
+    }
+
+    .engagement-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .engagement-link {
+      font-family: var(--sans);
+      font-size: 0.9rem;
+      font-weight: 400;
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.3s ease;
+      margin-left: 0.15rem;
+    }
+
+    .engagement-link:hover {
+      border-bottom-color: var(--accent);
+    }
+
     /* ── GitHub README ── */
     .readme-container {
       background: var(--bg-raised);
@@ -534,6 +581,7 @@
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#writing">Writing</a></li>
+        <li><a href="#engagements">Engagements</a></li>
         <li><a href="#github">GitHub</a></li>
       </ul>
     </div>
@@ -603,6 +651,28 @@
           </article>
 
         </div>
+      </section>
+
+      <!-- Engagements -->
+      <section id="engagements">
+        <div class="section-rule"></div>
+        <div class="section-label">Engagements</div>
+        <h3 class="engagement-year">2026</h3>
+        <ul class="engagement-list">
+          <li>09 May — SKK GSB, Seoul: forward-deployed AI for the MBA cohort. <a class="engagement-link" href="engagements/2026-skk-gsb.html">link</a></li>
+          <li>21 May — Trueventus AI Agents Conference, Singapore: agents and the open internet. <a class="engagement-link" href="engagements/2026-trueventus.html">link</a></li>
+          <li>12 Jun — Oliver Wyman AI Festival: AI reshaping consulting workflows. <a class="engagement-link" href="engagements/2026-oliver-wyman.html">link</a></li>
+          <li>27 Jun — TheFirst Spark, Singapore: career panel and live debate. <a class="engagement-link" href="engagements/2026-thefirst-spark.html">link</a></li>
+          <li>29 Jun — The New GTM Panel #2: enterprise AI transformation and change. <a class="engagement-link" href="engagements/2026-new-gtm.html">link</a></li>
+          <li>23 Jul — IMDA × Ecosystm Connect: transforming customer experience with AI. <a class="engagement-link" href="engagements/2026-imda-ecosystm.html">link</a></li>
+          <li>02 Oct — BCG Southeast Asia: brown bag on conversational AI. <a class="engagement-link" href="engagements/2026-bcg-brown-bag.html">link</a></li>
+          <li>17 Nov — Sierra Summit Singapore: Ghostwriter breakout. <a class="engagement-link" href="engagements/2026-sierra-summit.html">link</a></li>
+          <li>18 Nov — Singapore FinTech Festival: Ghostwriter lightning talk at Sierra booth. <a class="engagement-link" href="engagements/2026-fintech-festival.html">link</a></li>
+        </ul>
+        <h3 class="engagement-year">2025</h3>
+        <ul class="engagement-list">
+          <li>31 Oct — Future Re:Wired @ SWITCH, Marina Bay Sands: AI Beats Bash (interactive AI × music finale). <a class="engagement-link" href="engagements/2025-future-rewired-switch.html">link</a></li>
+        </ul>
       </section>
 
       <!-- GitHub -->

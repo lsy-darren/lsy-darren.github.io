@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Future Re:Wired @ SWITCH — AI Beats Bash — Darren Lee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --bg: #0e0e0e; --text: #d4cfc8; --text-dim: #7a756d; --text-bright: #ebe6de;
+      --accent: #c8a882; --rule: #2a2724;
+      --serif: 'Newsreader', Georgia, serif; --sans: 'Outfit', system-ui, sans-serif;
+    }
+    html { font-size: 17px; scroll-behavior: smooth; }
+    body { background: var(--bg); color: var(--text); font-family: var(--sans); font-weight: 300; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+    ::selection { background: var(--accent); color: var(--bg); }
+    .container { max-width: 640px; margin: 0 auto; padding: 0 2rem; }
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 1.5rem 0;
+      background: rgba(14, 14, 14, 0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid transparent; transition: border-color 0.4s ease; }
+    nav.scrolled { border-bottom-color: var(--rule); }
+    nav .container { display: flex; align-items: center; justify-content: space-between; }
+    .nav-name { font-family: var(--serif); font-size: 1.05rem; font-weight: 400; color: var(--text-bright); text-decoration: none; }
+    .nav-back { font-size: 0.78rem; color: var(--text-dim); text-decoration: none; text-transform: uppercase; letter-spacing: 0.12em; transition: color 0.3s ease; }
+    .nav-back:hover { color: var(--text-bright); }
+    main { padding-top: 8rem; padding-bottom: 6rem; }
+    .article-meta { font-size: 0.78rem; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.12em; margin-bottom: 1.5rem; }
+    h1 { font-family: var(--serif); font-size: 2rem; font-weight: 400; color: var(--text-bright); line-height: 1.25;
+      margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--rule); }
+    .article-body p { font-family: var(--serif); font-size: 1.05rem; line-height: 1.85; margin-bottom: 1.6rem; }
+    .article-body a { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.3s ease; }
+    .article-body a:hover { border-bottom-color: var(--accent); }
+    .article-links { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); font-size: 0.88rem; }
+    .article-links p { font-family: var(--sans); font-size: 0.88rem; margin-bottom: 0.75rem; }
+    @media (max-width: 600px) { h1 { font-size: 1.5rem; } .article-body p { font-size: 1rem; } }
+  </style>
+</head>
+<body>
+  <nav id="nav">
+    <div class="container">
+      <a class="nav-name" href="../index.html">Darren Lee</a>
+      <a class="nav-back" href="../index.html#engagements">← Engagements</a>
+    </div>
+  </nav>
+  <main>
+    <div class="container">
+      <div class="article-meta">31 Oct 2025 · Marina Bay Sands, Singapore</div>
+      <h1>Future Re:Wired @ SWITCH — AI Beats Bash</h1>
+      <div class="article-body">
+        <p>In late October I closed out Future Re:Wired, the youth track at Singapore Week of Innovation &amp; Technology (SWITCH), with AI Beats Bash — a finale that treated music as a live experiment in how we tell human work from machine work. I was still a BCG consultant then; the brief was less keynote, more host and demo: keep a hall of students engaged while making the ideas tangible.</p>
+        <p>We ran an interactive guessing game across six tracks — AI-made or human-made? — and the room split more often than anyone expected. That friction is the point: when generation is cheap, attribution and taste become the scarce skills.</p>
+        <p>Next we co-created a Future Re:Wired theme song from words the audience shouted out, using Suno and ElevenMusic, then remixed it on stage. It was messy, loud, and intentionally unfinished — closer to a studio session than a slide deck.</p>
+        <p>Wavesparks, who produce Future Re:Wired, published a full recap of the programme on their site. I wrote a longer reflection on LinkedIn after the event about what it felt like to DJ a conversation about artist identity when the tools move this fast.</p>
+        <div class="article-links">
+          <p><a href="https://wavesparks.co/future-rewired" target="_blank" rel="noopener">Wavesparks — Future Re:Wired recap</a></p>
+          <p><a href="https://www.linkedin.com/posts/lsydarren_futurerewired-musictech-activity-7406996591326388224-lWMo" target="_blank" rel="noopener">Darren Lee on LinkedIn — event recap (Dec 2025)</a></p>
+          <p><a href="https://www.linkedin.com/posts/lsydarren_futurerewired-aibeatsbash-sunoai-activity-7407698719522906112-fLrg" target="_blank" rel="noopener">Follow-up post — co-created theme song</a></p>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script>
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 10));
+  </script>
+</body>
+</html>

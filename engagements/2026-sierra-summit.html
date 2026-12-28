@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sierra Summit Singapore — Darren Lee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --bg: #0e0e0e; --text: #d4cfc8; --text-dim: #7a756d; --text-bright: #ebe6de;
+      --accent: #c8a882; --rule: #2a2724;
+      --serif: 'Newsreader', Georgia, serif; --sans: 'Outfit', system-ui, sans-serif;
+    }
+    html { font-size: 17px; scroll-behavior: smooth; }
+    body { background: var(--bg); color: var(--text); font-family: var(--sans); font-weight: 300; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+    ::selection { background: var(--accent); color: var(--bg); }
+    .container { max-width: 640px; margin: 0 auto; padding: 0 2rem; }
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 1.5rem 0;
+      background: rgba(14, 14, 14, 0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid transparent; transition: border-color 0.4s ease; }
+    nav.scrolled { border-bottom-color: var(--rule); }
+    nav .container { display: flex; align-items: center; justify-content: space-between; }
+    .nav-name { font-family: var(--serif); font-size: 1.05rem; font-weight: 400; color: var(--text-bright); text-decoration: none; }
+    .nav-back { font-size: 0.78rem; color: var(--text-dim); text-decoration: none; text-transform: uppercase; letter-spacing: 0.12em; transition: color 0.3s ease; }
+    .nav-back:hover { color: var(--text-bright); }
+    main { padding-top: 8rem; padding-bottom: 6rem; }
+    .article-meta { font-size: 0.78rem; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.12em; margin-bottom: 1.5rem; }
+    h1 { font-family: var(--serif); font-size: 2rem; font-weight: 400; color: var(--text-bright); line-height: 1.25;
+      margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--rule); }
+    .recap-note { font-size: 0.88rem; color: var(--text-dim); border-left: 2px solid var(--accent); padding-left: 1rem; margin-bottom: 2rem; font-style: italic; }
+    .article-body p { font-family: var(--serif); font-size: 1.05rem; line-height: 1.85; margin-bottom: 1.6rem; }
+    .article-body a { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.3s ease; }
+    .article-body a:hover { border-bottom-color: var(--accent); }
+    .article-figure { margin: 2.2rem 0; }
+    .article-figure img { width: 100%; height: auto; border-radius: 4px; border: 1px solid var(--rule); display: block; }
+    .article-figure figcaption { font-size: 0.75rem; color: var(--text-dim); margin-top: 0.55rem; letter-spacing: 0.04em; }
+    @media (max-width: 600px) { h1 { font-size: 1.5rem; } .article-body p { font-size: 1rem; } }
+  </style>
+  <!-- Darren: add customer anecdotes only if cleared for web. -->
+</head>
+<body>
+  <nav id="nav">
+    <div class="container">
+      <a class="nav-name" href="../index.html">Darren Lee</a>
+      <a class="nav-back" href="../index.html#engagements">← Engagements</a>
+    </div>
+  </nav>
+  <main>
+    <div class="container">
+      <div class="article-meta">17 November 2026 · Singapore</div>
+      <h1>Sierra Summit Singapore</h1>
+      
+      <div class="article-body">
+        <p>Sierra’s Singapore summit brought together customers, partners, and builders working on agentic customer experience. I led a breakout called “Ghostwriter: From Tool to Teammate” — a frame I have been using to describe how drafting assistants evolve into collaborators with memory, judgment, and shared context.</p><p>The talk walked through what changes when an agent does not just complete a sentence but participates in a workflow: approvals, brand risk, retrieval freshness, and the human habit of treating suggestions as drafts versus decisions.</p><p>The room had the energy of people who have shipped real volume — not hobbyists. Questions skewed practical: latency budgets, multilingual tone, and how to stage autonomy so trust compounds instead of eroding after the first bad answer.</p><p>If you are exploring Sierra’s roadmap for the region, the summit agenda remains the best public index of sessions and themes.</p>
+        
+        <figure class="article-figure">
+          <img src="../assets/engagements/sierra-summit/breakout.jpg" alt="" loading="lazy" width="1600" height="1000">
+          <figcaption>Breakout: “Ghostwriter: From Tool to Teammate.”</figcaption>
+        </figure>
+        <figure class="article-figure">
+          <img src="../assets/engagements/sierra-summit/stage.jpg" alt="" loading="lazy" width="1600" height="1000">
+          <figcaption>On stage — Ghostwriter session.</figcaption>
+        </figure>
+        <figure class="article-figure">
+          <img src="../assets/engagements/sierra-summit/podium.jpg" alt="" loading="lazy" width="1600" height="1000">
+          <figcaption>Sierra Summit podium.</figcaption>
+        </figure>
+        <figure class="article-figure">
+          <img src="../assets/engagements/sierra-summit/hall.jpg" alt="" loading="lazy" width="1600" height="1000">
+          <figcaption>Main hall — Sierra Summit Singapore.</figcaption>
+        </figure>
+        <p><a href="https://sierra.ai/sierra-summit-2026-singapore-register" target="_blank" rel="noopener">Summit agenda</a></p>
+      </div>
+    </div>
+  </main>
+  <script>
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 10));
+  </script>
+</body>
+</html>

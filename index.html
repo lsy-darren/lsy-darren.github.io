@@ -327,62 +327,44 @@
       color: var(--accent);
     }
 
-    .article-links {
+    /* ── Engagements ── */
+    .engagement-year {
+      font-family: var(--serif);
+      font-size: 1.2rem;
+      font-weight: 400;
+      color: var(--text-bright);
+      margin-bottom: 1.8rem;
+    }
+
+    .engagement-list {
+      list-style: none;
       display: flex;
       flex-direction: column;
-      align-items: flex-start;
-      gap: 0.35rem;
+      gap: 1.25rem;
     }
 
-    .source-pending {
-      font-size: 0.72rem;
+    .engagement-list li {
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .engagement-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .engagement-list a {
+      font-family: var(--serif);
+      font-size: 1.05rem;
       font-weight: 400;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
+      line-height: 1.55;
+      color: var(--text-bright);
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .engagement-list a:hover {
       color: var(--accent);
-      background: var(--accent-dim);
-      padding: 0.25rem 0.55rem;
-      border-radius: 2px;
-      display: inline-block;
-      margin-bottom: 0.75rem;
-    }
-
-    /* ── Speaking gallery ── */
-    .speaking-gallery-label {
-      font-size: 0.72rem;
-      font-weight: 400;
-      text-transform: uppercase;
-      letter-spacing: 0.18em;
-      color: var(--text-dim);
-      margin-top: 3.5rem;
-      margin-bottom: 1.5rem;
-    }
-
-    .speaking-gallery {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1rem;
-    }
-
-    .speaking-gallery figure {
-      margin: 0;
-    }
-
-    .speaking-gallery img {
-      width: 100%;
-      aspect-ratio: 16 / 10;
-      object-fit: cover;
-      border: 1px solid var(--rule);
-      border-radius: 4px;
-      background: var(--bg-raised);
-      display: block;
-    }
-
-    .speaking-gallery figcaption {
-      font-size: 0.7rem;
-      color: var(--text-dim);
-      letter-spacing: 0.04em;
-      margin-top: 0.45rem;
     }
 
     /* ── GitHub README ── */
@@ -580,10 +562,6 @@
       section { padding: 3rem 0; }
 
       .section-rule { margin-bottom: 3rem; }
-
-      .speaking-gallery {
-        grid-template-columns: 1fr;
-      }
     }
   </style>
 </head>
@@ -596,7 +574,7 @@
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#writing">Writing</a></li>
-        <li><a href="#speaking">Speaking</a></li>
+        <li><a href="#engagements">Engagements</a></li>
         <li><a href="#github">GitHub</a></li>
       </ul>
     </div>
@@ -668,161 +646,22 @@
         </div>
       </section>
 
-      <!-- Speaking -->
-      <section id="speaking">
+      <!-- Engagements -->
+      <section id="engagements">
         <div class="section-rule"></div>
-        <div class="section-label">Speaking</div>
-        <div class="article-list">
-
-          <article class="article-item">
-            <div class="article-meta">
-              <span class="article-tag">May 2026</span>
-            </div>
-            <h3 class="article-title">Sungkyunkwan University (SKK GSB), South Korea</h3>
-            <p class="article-excerpt">Spoke to the Business Analytics MBA cohort about forward-deployed AI teams and the skills they need.</p>
-            <div class="article-links">
-              <a href="https://www.linkedin.com/posts/lsydarren_spent-an-afternoon-at-sungkyunkwan-university-activity-7465707573443407873-U0fd" class="article-read" target="_blank" rel="noopener">LinkedIn recap →</a>
-              <a href="https://www.linkedin.com/posts/raunaq-pungaliya-26511b23_such-a-fun-evening-genya-smagin-the-right-activity-7459726765586923520-yvgy" class="article-read" target="_blank" rel="noopener">Host recap →</a>
-            </div>
-          </article>
-
-          <article class="article-item">
-            <div class="article-meta">
-              <span class="article-tag">20–21 May 2026</span>
-            </div>
-            <h3 class="article-title">Trueventus AI Agents Conference, Singapore</h3>
-            <div class="article-links">
-              <a href="https://www.teema.org.tw/download/doc/AI%20Agents%20SG%20%28Brochure%29%201%20Khyl%5B20251229%5D.pdf#page=2" class="article-read" target="_blank" rel="noopener">Original conference brochure →</a>
-            </div>
-          </article>
-
-          <article class="article-item">
-            <div class="article-meta">
-              <span class="article-tag">12 June 2026</span>
-            </div>
-            <h3 class="article-title">Oliver Wyman AI Festival</h3>
-            <p class="source-pending">Source pending</p>
-            <p class="article-excerpt">Joined a panel on how AI is reshaping consulting and how firms could build AI into day-to-day workflows.</p>
-          </article>
-
-          <article class="article-item">
-            <div class="article-meta">
-              <span class="article-tag">27 June 2026</span>
-            </div>
-            <h3 class="article-title">TheFirst Spark Youth Symposium</h3>
-            <p class="article-excerpt">Career panel and live debate.</p>
-            <div class="article-links">
-              <a href="https://wavesparks.co/first-spark" class="article-read" target="_blank" rel="noopener">Organizer →</a>
-            </div>
-          </article>
-
-          <article class="article-item">
-            <div class="article-meta">
-              <span class="article-tag">29 June 2026</span>
-            </div>
-            <h3 class="article-title">The New GTM Panel #2</h3>
-            <p class="article-excerpt">Enterprise AI transformation and change management.</p>
-            <div class="article-links">
-              <a href="https://luma.com/ohmmrj9g" class="article-read" target="_blank" rel="noopener">Luma →</a>
-              <a href="https://www.linkedin.com/posts/lsydarren_thank-you-hansel-tantohari-for-having-me-activity-7475205608875556865-VVM-" class="article-read" target="_blank" rel="noopener">LinkedIn recap →</a>
-            </div>
-          </article>
-
-          <article class="article-item">
-            <div class="article-meta">
-              <span class="article-tag">23 July 2026</span>
-            </div>
-            <h3 class="article-title">IMDA × Ecosystm Connect</h3>
-            <p class="article-excerpt">“Transforming Customer Experience.”</p>
-            <div class="article-links">
-              <a href="https://ecosystm.io/?event=ecosystm-connect-building-for-real-world-ai-use" class="article-read" target="_blank" rel="noopener">Event page →</a>
-            </div>
-          </article>
-
-          <article class="article-item">
-            <div class="article-meta">
-              <span class="article-tag">2 October 2026</span>
-            </div>
-            <h3 class="article-title">BCG Southeast Asia TDA / Platinion brown bag</h3>
-            <p class="source-pending">Source pending</p>
-            <p class="article-excerpt">Talk on conversational AI.</p>
-          </article>
-
-          <article class="article-item">
-            <div class="article-meta">
-              <span class="article-tag">17 November 2026</span>
-            </div>
-            <h3 class="article-title">Sierra Summit Singapore</h3>
-            <p class="article-excerpt">Breakout “Ghostwriter: From Tool to Teammate.”</p>
-            <div class="article-links">
-              <a href="https://sierra.ai/sierra-summit-2026-singapore-register" class="article-read" target="_blank" rel="noopener">Agenda →</a>
-            </div>
-          </article>
-
-          <article class="article-item">
-            <div class="article-meta">
-              <span class="article-tag">18 November 2026</span>
-            </div>
-            <h3 class="article-title">Singapore FinTech Festival</h3>
-            <p class="article-excerpt">Lightning talk same title at Sierra booth.</p>
-            <div class="article-links">
-              <a href="https://www.fintechfestival.sg/agenda/agnd923-booth-2g25-ghostwriter-from-tool-to-teammate" class="article-read" target="_blank" rel="noopener">Listing →</a>
-            </div>
-          </article>
-
-        </div>
-
-        <p class="speaking-gallery-label">Photos</p>
-        <div class="speaking-gallery">
-          <figure>
-            <img src="assets/speaking/2026-05-skk-gsb-01.jpg" alt="Speaking at Sungkyunkwan University" loading="lazy" width="800" height="500">
-            <figcaption>SKK GSB · May 2026</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/speaking/trueventus-speaking.jpg" alt="Trueventus AI Agents Conference" loading="lazy" width="800" height="500">
-            <figcaption>Trueventus · May 2026</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/speaking/2026-06-oliver-wyman-01.jpg" alt="Oliver Wyman AI Festival" loading="lazy" width="800" height="500">
-            <figcaption>Oliver Wyman · June 2026</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/speaking/2026-06-thefirst-spark-01.jpg" alt="TheFirst Spark Youth Symposium" loading="lazy" width="800" height="500">
-            <figcaption>TheFirst Spark · June 2026</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/speaking/2026-06-new-gtm-01.jpg" alt="The New GTM Panel" loading="lazy" width="800" height="500">
-            <figcaption>The New GTM · June 2026</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/speaking/2026-07-imda-ecosystm-01.jpg" alt="IMDA × Ecosystm Connect" loading="lazy" width="800" height="500">
-            <figcaption>IMDA × Ecosystm · July 2026</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/speaking/2026-10-bcg-brown-bag-01.jpg" alt="BCG brown bag session" loading="lazy" width="800" height="500">
-            <figcaption>BCG · October 2026</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/speaking/2026-11-sierra-summit-01.jpg" alt="Ghostwriter breakout at Sierra Summit" loading="lazy" width="800" height="500">
-            <figcaption>Sierra Summit · Breakout · November 2026</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/speaking/2026-11-sierra-summit-02.jpg" alt="Ghostwriter session at Sierra Summit" loading="lazy" width="800" height="500">
-            <figcaption>Sierra Summit · On stage · November 2026</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/speaking/2026-11-sierra-summit-03.jpg" alt="Sierra Summit podium" loading="lazy" width="800" height="500">
-            <figcaption>Sierra Summit · Podium · November 2026</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/speaking/2026-11-sierra-summit-04.jpg" alt="Sierra Summit auditorium" loading="lazy" width="800" height="500">
-            <figcaption>Sierra Summit · Main hall · November 2026</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/speaking/2026-11-fintech-festival-01.jpg" alt="Sierra booth at Singapore FinTech Festival" loading="lazy" width="800" height="500">
-            <figcaption>FinTech Festival · Sierra booth · November 2026</figcaption>
-          </figure>
-        </div>
+        <div class="section-label">Engagements</div>
+        <h3 class="engagement-year">2026</h3>
+        <ul class="engagement-list">
+          <li><a href="engagements/2026-skk-gsb.html">May — SKK GSB, Seoul: forward-deployed AI for the Business Analytics MBA cohort</a></li>
+          <li><a href="engagements/2026-trueventus.html">20–21 May — Trueventus AI Agents Conference, Singapore: agents and the open internet</a></li>
+          <li><a href="engagements/2026-oliver-wyman.html">12 June — Oliver Wyman AI Festival: AI reshaping consulting workflows</a></li>
+          <li><a href="engagements/2026-thefirst-spark.html">27 June — TheFirst Spark, Singapore: career panel and live debate</a></li>
+          <li><a href="engagements/2026-new-gtm.html">29 June — The New GTM Panel #2: enterprise AI transformation and change</a></li>
+          <li><a href="engagements/2026-imda-ecosystm.html">23 July — IMDA × Ecosystm Connect: transforming customer experience with AI</a></li>
+          <li><a href="engagements/2026-bcg-brown-bag.html">2 October — BCG Southeast Asia: brown bag on conversational AI</a></li>
+          <li><a href="engagements/2026-sierra-summit.html">17 November — Sierra Summit Singapore: Ghostwriter breakout</a></li>
+          <li><a href="engagements/2026-fintech-festival.html">18 November — Singapore FinTech Festival: Ghostwriter lightning talk at Sierra booth</a></li>
+        </ul>
       </section>
 
       <!-- GitHub -->

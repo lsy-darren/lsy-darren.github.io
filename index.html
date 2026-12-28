@@ -337,34 +337,37 @@
     }
 
     .engagement-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 1.25rem;
+      list-style: disc;
+      padding-left: 1.2rem;
+      margin: 0;
     }
 
     .engagement-list li {
-      padding-bottom: 1.25rem;
-      border-bottom: 1px solid var(--rule);
+      font-family: var(--serif);
+      font-size: 1.02rem;
+      font-weight: 400;
+      line-height: 1.5;
+      color: var(--text);
+      margin-bottom: 0.45rem;
     }
 
     .engagement-list li:last-child {
-      border-bottom: none;
-      padding-bottom: 0;
+      margin-bottom: 0;
     }
 
-    .engagement-list a {
-      font-family: var(--serif);
-      font-size: 1.05rem;
+    .engagement-link {
+      font-family: var(--sans);
+      font-size: 0.9rem;
       font-weight: 400;
-      line-height: 1.55;
-      color: var(--text-bright);
+      color: var(--accent);
       text-decoration: none;
-      transition: color 0.3s ease;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.3s ease;
+      margin-left: 0.15rem;
     }
 
-    .engagement-list a:hover {
-      color: var(--accent);
+    .engagement-link:hover {
+      border-bottom-color: var(--accent);
     }
 
     /* ── GitHub README ── */
@@ -652,15 +655,15 @@
         <div class="section-label">Engagements</div>
         <h3 class="engagement-year">2026</h3>
         <ul class="engagement-list">
-          <li><a href="engagements/2026-skk-gsb.html">May — SKK GSB, Seoul: forward-deployed AI for the Business Analytics MBA cohort</a></li>
-          <li><a href="engagements/2026-trueventus.html">20–21 May — Trueventus AI Agents Conference, Singapore: agents and the open internet</a></li>
-          <li><a href="engagements/2026-oliver-wyman.html">12 June — Oliver Wyman AI Festival: AI reshaping consulting workflows</a></li>
-          <li><a href="engagements/2026-thefirst-spark.html">27 June — TheFirst Spark, Singapore: career panel and live debate</a></li>
-          <li><a href="engagements/2026-new-gtm.html">29 June — The New GTM Panel #2: enterprise AI transformation and change</a></li>
-          <li><a href="engagements/2026-imda-ecosystm.html">23 July — IMDA × Ecosystm Connect: transforming customer experience with AI</a></li>
-          <li><a href="engagements/2026-bcg-brown-bag.html">2 October — BCG Southeast Asia: brown bag on conversational AI</a></li>
-          <li><a href="engagements/2026-sierra-summit.html">17 November — Sierra Summit Singapore: Ghostwriter breakout</a></li>
-          <li><a href="engagements/2026-fintech-festival.html">18 November — Singapore FinTech Festival: Ghostwriter lightning talk at Sierra booth</a></li>
+          <li>09 May — SKK GSB, Seoul: forward-deployed AI for the MBA cohort. <a class="engagement-link" href="engagements/2026-skk-gsb.html">link</a></li>
+          <li>20 May — Trueventus AI Agents Conference, Singapore: agents and the open internet. <a class="engagement-link" href="engagements/2026-trueventus.html">link</a></li>
+          <li>12 Jun — Oliver Wyman AI Festival: AI reshaping consulting workflows. <a class="engagement-link" href="engagements/2026-oliver-wyman.html">link</a></li>
+          <li>27 Jun — TheFirst Spark, Singapore: career panel and live debate. <a class="engagement-link" href="engagements/2026-thefirst-spark.html">link</a></li>
+          <li>29 Jun — The New GTM Panel #2: enterprise AI transformation and change. <a class="engagement-link" href="engagements/2026-new-gtm.html">link</a></li>
+          <li>23 Jul — IMDA × Ecosystm Connect: transforming customer experience with AI. <a class="engagement-link" href="engagements/2026-imda-ecosystm.html">link</a></li>
+          <li>02 Oct — BCG Southeast Asia: brown bag on conversational AI. <a class="engagement-link" href="engagements/2026-bcg-brown-bag.html">link</a></li>
+          <li>17 Nov — Sierra Summit Singapore: Ghostwriter breakout. <a class="engagement-link" href="engagements/2026-sierra-summit.html">link</a></li>
+          <li>18 Nov — Singapore FinTech Festival: Ghostwriter lightning talk at Sierra booth. <a class="engagement-link" href="engagements/2026-fintech-festival.html">link</a></li>
         </ul>
       </section>
 
